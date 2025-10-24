@@ -1,0 +1,21 @@
+.parent{
+    width: 400px;
+    height: 400px;
+    background: aqua;
+    position: relative;
+    margin: 150px;
+border-radius: 100%;
+}
+
+.child{
+    width: 200px;
+    height: 200px;
+    background: red;
+    position: absolute;
+    bottom: 228px;
+    right: 226px;
+    border-radius: 100%;
+}
+body{
+    background: gray;
+}
